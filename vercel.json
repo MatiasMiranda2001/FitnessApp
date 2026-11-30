@@ -4,6 +4,10 @@
     {
       "path": "/api/cron/sync-subscriptions",
       "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/nudge",
+      "schedule": "0 20 1,7,13,19,25 * *"
     }
   ]
 }
